@@ -1,4 +1,3 @@
-
 <h1 align="center"><b>Hola soy Ángela ^^ </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <!-- otro servidor útil: https://readme-typing-svg.demolab.com? -->
